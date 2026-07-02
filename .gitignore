@@ -1,0 +1,9 @@
+# Local Codex workspace scratch directories
+/work/
+/outputs/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
