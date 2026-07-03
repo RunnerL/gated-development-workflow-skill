@@ -1,6 +1,6 @@
 interface:
   display_name: "Gated Development Workflow"
-  short_description: "按审核门禁生成需求设计实施计划实现评审和PR评审文档"
-  default_prompt: "Use $gated-development-workflow to handle this project development task with documentation and approval gates."
+  short_description: "共享开发主机上的门禁开发、任务追溯、并发控制和Git身份规范"
+  default_prompt: "Use $gated-development-workflow to handle this shared-host development task with documentation gates, task traceability, concurrency checks, and GitLab author mapping."
 policy:
   allow_implicit_invocation: true

@@ -2,6 +2,33 @@
 
 This file records iterations of the `gated-development-workflow` skill.
 
+## 2026-07-03 - v1.1.0
+
+### Changed
+
+- Changed the skill body and references to Chinese-first wording.
+- Generalized the skill from nVidia Nano-specific usage to any shared development board, edge device, remote Linux host, or server that can run Claude Code or Codex.
+- Replaced fixed `/home/nvidia/agent-workspace` paths with configurable `<AGENT_WORKSPACE>` guidance.
+- Expanded identity wording from Feishu-only to generic collaboration-platform users while keeping Feishu-compatible examples.
+
+## 2026-07-03 - v1.0.0
+
+### Added
+
+- Added shared-host task traceability requirements for collaboration-platform driven development.
+- Added workspace boundaries for generated files, logs, cache, outputs, and project code.
+- Added GitLab commit author mapping rules for collaboration-platform operators.
+- Added concurrency-control guidance for one-task-one-branch development, active locks, overlapping file checks, push timing, and conflict handling.
+- Added references:
+  - `references/collaboration-task-templates.md`
+  - `references/gitlab-identity.md`
+  - `references/concurrency-control.md`
+
+### Changed
+
+- Integrated the previous gated document workflow with shared development-host collaboration rules.
+- Moved long templates and detailed operational rules into references to keep `SKILL.md` focused.
+
 ## 2026-07-02 - v0.2.1
 
 ### Fixed
